@@ -1,0 +1,13 @@
+conclusion_ou_jalon,fichier,ligne_ou_champ,sha256_du_fichier,ce_que_ca_montre,confiance
+J1 premiere revendication (13/12 20:55 Paris),revendications/noctua/telegram-export.json,id 4417 / date_unixtime 1797191700,cdef5020c927e6728ef328779812f99df38a10b9a36496a90c4b7803d9c40a22,"NOCTUA publie a 19:55 UTC (20:55 Paris), avant VELKAN (22:04 Paris)",elevee
+J2 delai alerte critique -> revendication (5442 min),client/alertes-nexusops.csv,2026-12-10 02:13,f84c6391d849c0c62f1dad26813f07a0285de1466a36d2bf00c6cf23ebc171c1,Alerte critique SRV-EXTRA-01 w3wp.exe -> cmd.exe,elevee
+J3 332 lignes communes,revendications/velkan/echantillon.csv,332 lignes normalisees,093395b1e8ea1bfa636cccac33cfbff6cb9573b50b24e3a41aa6e361781a6b5f,100% de VELKAN est inclus dans NOCTUA (360 lignes),elevee
+J4 10 communes exposees,revendications/noctua/arbre-fichiers.csv,COLL-1288..COLL-8092,4d0008931e9f4672ea8dc2528bbd03907a3e07cf9126a9e0140de0bf5ab0e4ec,10 codes clients identiques dans les deux arbres de fichiers,elevee
+J5 porte d entree probable,surface/dns-actuel.csv,extranet-collectivites.valmeris.example,35d70164fc2028623f00b0652b3020e9ced7f13338d18e1b3324846a1955cece,Correle avec alerte NexusOps SRV-EXTRA-01 et page-etat.txt,elevee
+J6 domaine phishing,client/signalement-commune.eml,From / lien de reinitialisation,0fad4369e37aec7511faec81049bebef8ac1f7f0a5d37a12f20ea43b8782983c,valmeris-assistance.example utilise pour hameconner Hautecombe,elevee
+J7 IP serveur web VELKAN,surface/scan-public.jsonl,192.0.2.211:443,0e707d70e5fb6324a465923751e2148bc500b50dfb725967125043e3635ca06b,Empreinte SHA-256 DER du certificat identique a celui du .onion VELKAN,elevee
+J8 commune signalement phishing,client/signalement-commune.eml,To: accueil@mairie-hautecombe.example,0fad4369e37aec7511faec81049bebef8ac1f7f0a5d37a12f20ea43b8782983c,Mairie de Hautecombe a signale le mail le 15/12 a 09:30,elevee
+H2 recyclage 2023 ecarte,anciennes-fuites/trivelle-2023-index.csv,index SHA-256,a1a136fcb0cd1e5cdab03c9efbc5b49af9de8729302074f7d6a217c5d3df4ee6,0 correspondance avec les echantillons VELKAN et NOCTUA,elevee
+Fausse note ANSSI ecartee,documents/provenance.txt,ligne 1,f9a0e19388afb2026d9ef734728e8c716133417b5a87725e0986b04cec33e294,Recue depuis une adresse gratuite sans signature numerique,elevee
+Faux article presse ecarte,presse/site-officiel-echo-numerique.txt,ligne 1,a1c70c927d1e03292a16ed2abd32400fc257e08b4c229f30fe266a823d416549,Aucun resultat pour Valmeris sur echo-numerique.example,elevee
+Financement BTC NOCTUA,blockchain/transactions.csv,bf4dfe47c03e00fb879c452ff6e5f34f,ba8b3751f53a8256d4e027f1375973cf1304933840c13b157fd9ad8cb9bb8816,0.00090 BTC envoyes vers l adresse de NOCTUA le 03/12 07:15,moyenne

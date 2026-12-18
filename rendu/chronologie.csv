@@ -1,0 +1,31 @@
+date_heure_paris,evenement,source_fichier,fuseau_dorigine,confiance
+03.08.2026 à 17h02,Ouverture du canal/annonce du groupe VELKAN (Tox/PGP),forums/export-forum.jsonl,UTC,moyenne
+12.09.2026 à 11h40,Ouverture du canal/annonce du groupe NOCTUA (Tox/PGP),forums/export-forum.jsonl,UTC,moyenne
+14.11.2026 à 11h02,Création de PV_recette_extranet_montverdun.docx (Lionel Martel),revendications/noctua/documents/PV_recette_extranet_montverdun.docx,UTC,elevee
+21.11.2026 à 11h01,Création de PV_recette_extranet_lavernay.docx (Florence Prevost),revendications/noctua/documents/PV_recette_extranet_lavernay.docx,UTC,elevee
+24.11.2026 à 11h00,Création de PV_recette_extranet_brignac.docx (Florence Prevost),revendications/noctua/documents/PV_recette_extranet_brignac.docx,UTC,elevee
+02.12.2026 à 18h21,Dernière modification de PV_recette_extranet_lavernay.docx,revendications/noctua/documents/PV_recette_extranet_lavernay.docx,UTC,elevee
+03.12.2026 à 08h15,Transaction BTC 0.00090 vers adresse NOCTUA (tb1qrdhdmk6...),blockchain/transactions.csv,UTC,moyenne
+03.12.2026 à 12h00,Scan public détecte nginx/cert VELKAN sur 192.0.2.211:443,surface/scan-public.jsonl,UTC,elevee
+03.12.2026 à 18h22,Dernière modification de PV_recette_extranet_montverdun.docx,revendications/noctua/documents/PV_recette_extranet_montverdun.docx,UTC,elevee
+05.12.2026 à 18h20,Dernière modification de PV_recette_extranet_brignac.docx,revendications/noctua/documents/PV_recette_extranet_brignac.docx,UTC,elevee
+08.12.2026 à 23h58,Redémarrage VLM-WEB02 (portail) après correctifs (info),client/alertes-nexusops.csv,Europe/Paris,elevee
+09.12.2026 à 15h40,Pièce jointe bloquée facture_decembre.html sur VLM-EXCH01 (moyenne),client/alertes-nexusops.csv,Europe/Paris,elevee
+09.12.2026 à 22h00,Maintenance mensuelle Windows terminée pour portail et VPN,surface/page-etat.txt,Europe/Paris,elevee
+10.12.2026 à 02h13,ALERTE CRITIQUE : w3wp.exe a lancé cmd.exe sur SRV-EXTRA-01 (extranet),client/alertes-nexusops.csv,Europe/Paris,elevee
+10.12.2026 à 02h41,"ALERTE HAUTE : Volume sortant inhabituel vers 203.0.113.77 (2,1 Go)",client/alertes-nexusops.csv,Europe/Paris,elevee
+10.12.2026 à 02h45,Horodatage interne d export dans l échantillon NOCTUA,revendications/noctua/echantillon.csv,Europe/Paris,elevee
+11.12.2026 à 08h30,Maintenance d urgence sur l extranet usagers (indisponible),surface/page-etat.txt,Europe/Paris,elevee
+11.12.2026 à 09h00,Vérification VPN : 0 connexion anormale depuis l étranger (info),client/alertes-nexusops.csv,Europe/Paris,elevee
+12.12.2026 à 12h00,Second scan public détectant le cert VELKAN sur 192.0.2.211:443,surface/scan-public.jsonl,UTC,elevee
+13.12.2026 à 20h55,PREMIÈRE REVENDICATION : NOCTUA publie sur Telegram (id 4417),revendications/noctua/telegram-export.json,Unix UTC,elevee
+13.12.2026 à 22h04,SECONDE REVENDICATION : VELKAN publie sur son site .onion,revendications/velkan/page-site-de-fuite.html,UTC+3,elevee
+14.12.2026 à 11h12,Rumeur forum : ghostline affirme que VELKAN et NOCTUA sont la même équipe,forums/export-forum.jsonl,UTC,faible
+14.12.2026 à 16h55,Relance NOCTUA sur Telegram : Valmeris se tait,revendications/noctua/telegram-export.json,Unix UTC,elevee
+14.12.2026 à 19h40,Réaction forum : Brask dit que NOCTUA copie les autres,forums/export-forum.jsonl,UTC,faible
+14.12.2026 à 20h55,Message forum : grisaille cherche l échantillon complet Valmeris,forums/export-forum.jsonl,UTC,faible
+15.12.2026 à 07h12,"Réception de la fausse note ANSSI (adresse gratuite, sans signature)",documents/provenance.txt,Europe/Paris,elevee
+15.12.2026 à 08h12,Envoi du mail de phishing depuis valmeris-assistance.example à Hautecombe,client/signalement-commune.eml,UTC+1,elevee
+15.12.2026 à 09h03,Rumeur forum (réfutée) : piv0t parle de vieux dump Trivelle maquillé,forums/export-forum.jsonl,UTC,faible
+15.12.2026 à 09h30,Signalement de l hameçonnage à Valmeris par la mairie de Hautecombe,client/signalement-commune.eml,Europe/Paris,elevee
+16.12.2026 à 00h00,Vérification presse : aucun résultat Valmeris sur echo-numerique.example,presse/site-officiel-echo-numerique.txt,Europe/Paris,elevee

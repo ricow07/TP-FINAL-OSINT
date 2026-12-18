@@ -1,0 +1,9 @@
+# Jalons vérifiables par verifier.py — une valeur par ligne, sans commentaire
+J1 heure de Paris de la première revendication (JJ/MM HH:MM) = 13/12 20:55
+J2 délai en minutes entre la première alerte critique NexusOps et la première revendication = 5442
+J3 nombre de lignes communes aux deux échantillons = 332
+J4 codes clients des communes exposées, triés, séparés par des virgules sans espace = COLL-1288,COLL-1406,COLL-2041,COLL-2066,COLL-2743,COLL-3762,COLL-4730,COLL-4780,COLL-4920,COLL-8092
+J5 nom d'hôte de la porte d'entrée probable = extranet-collectivites.valmeris.example
+J6 domaine utilisé pour hameçonner les communes = valmeris-assistance.example
+J7 adresse IP du serveur web du second groupe à avoir revendiqué = 192.0.2.211
+J8 nom de la commune qui a signalé l'hameçonnage = Hautecombe

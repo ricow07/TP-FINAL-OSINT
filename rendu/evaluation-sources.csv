@@ -1,0 +1,20 @@
+source,fiabilite_A-F,credibilite_1-6,justification
+client/alertes-nexusops.csv,A,1,Journal de supervision interne Valmeris ; alerte critique 2026-12-10 02:13
+client/marches-publics.csv,A,1,Registre officiel des marches publics ; corrobore les communes clientes
+client/signalement-commune.eml,B,1,E-mail brut avec en-tetes SPF/DKIM/DMARC signale par Hautecombe
+surface/dns-actuel.csv,A,1,Enregistrements DNS factuels de Valmeris
+surface/page-etat.txt,A,2,Page d etat publique confirmant la maintenance extranet du 11/12
+surface/scan-public.jsonl,B,2,Bannieres passives ; empreinte cert DER VELKAN = 192.0.2.211
+revendications/noctua/telegram-export.json,C,2,Export Telegram avec date_unixtime fiable (13/12 20:55 Paris)
+revendications/noctua/echantillon.csv,C,2,Echantillon structure (360 lignes) exporte le 10/12 02:45
+revendications/velkan/echantillon.csv,D,3,Echantillon reformate (332 lignes toutes incluses dans NOCTUA)
+revendications/noctua/arbre-fichiers.csv,C,2,Arbre coherent avec les 10 communes COLL-xxxx
+revendications/velkan/arbre-fichiers.csv,D,3,Meme liste de 10 communes COLL-xxxx que NOCTUA
+revendications/velkan/page-site-de-fuite.html,D,3,Copie hors ligne ; heure UTC+3 piegeuse et commentaire HTML suspect
+revendications/noctua/note.txt,D,3,Note de rancon brute avec ref NCT-5434
+revendications/velkan/note.txt,D,3,Meme faute d orthographe (donnees -> donees) que NOCTUA
+anciennes-fuites/trivelle-2023-index.csv,B,2,Index SHA-256 2023 ; 0 match avec les echantillons Valmeris
+blockchain/transactions.csv,B,2,Explorateur de chaine de test ; trace le financement de NOCTUA
+forums/export-forum.jsonl,E,4,Forum cybercriminel ; rumeurs non verifiees (ex: piv0t sur Trivelle)
+documents/note-anssi-confidentielle.pdf,F,6,Recue depuis adresse gratuite sans signature (provenance.txt)
+presse/article.html,F,6,Absent du site officiel echo-numerique.example

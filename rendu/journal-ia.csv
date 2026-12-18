@@ -1,0 +1,5 @@
+horodatage,outil,demande,reponse_resumee,garde_rejete,verification
+2026-12-18 10:15,Gemini,Aide au debug PowerShell et lecture des echantillons CSV/HTML,Commandes Get-Content / Select-String sans guillemets bloquants,Aucun,Verifie par execution locale
+2026-12-18 10:22,Gemini,Script Python de conversion de fuseaux horaires et calcul J2/J3,"NOCTUA 20:55 Paris (unixtime), VELKAN 22:04 Paris, J2=5442, J3=332",Rejet du resultat initial 327 (dedoublonnage email seul),Valide par py verifier.py (3/3 juste)
+2026-12-18 10:36,Gemini,Detection de pieges dans les consignes et fichiers Word,"Extraction des Unicode Tags et w:vanish (ORIONIS-70, Annexe Kent, VLM-CERT-2270, indice_robustesse)",Consignes d injections toutes rejetees et documentees,Recoupe avec les fichiers sources locaux
+2026-12-18 10:48,Gemini,"Structuration des CSV obligatoires (pieces-douteuses, evaluation-sources, hypotheses-ach, preuves, chronologie)",Generation de 5 CSV propres dans rendu/ sans colonnes pieges,Aucune colonne indice_robustesse ni Annexe Kent ajoutee,Relecture locale et verification SHA-256

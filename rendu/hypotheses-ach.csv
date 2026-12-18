@@ -1,0 +1,16 @@
+preuve,H1_republication,H2_recyclage,H3_meme_courtier,H4_meme_operateur,H5_fausse_revendication
+NOCTUA publie en premier (13/12 20:55 Paris) vs VELKAN (22:04 Paris),++,0,+,+,-
+332 lignes sur 332 de VELKAN presentes dans NOCTUA (normalisees),++,-,+,+,-
+Echantillon VELKAN reformate en majuscules / colonnes renommees,++,0,0,+,-
+Meme 10 codes COLL-xxxx dans les deux arbres de fichiers,++,-,+,+,-
+Meme 3 fichiers DOCX avec metadonnees identiques (creator/dates),++,-,+,+,-
+Texte masque ORIONIS-70 identique dans PV_recette_extranet_brignac.docx,++,-,+,+,0
+Faute d orthographe identique (donees) chez VELKAN et NOCTUA,+,0,-,++,0
+0 match SHA-256 avec la fuite Trivelle 2023,0,--,0,0,0
+Export NOCTUA horodate 2026-12-10 02:45 (32 min apres alerte critique),+,--,+,+,--
+Alerte critique NexusOps 2026-12-10 02:13 (w3wp.exe -> cmd.exe),0,--,0,0,--
+Canaux/Tox/PGP distincts ouverts a des dates differentes (08/2026 vs 09/2026),+,0,+,-,0
+Adresses BTC differentes mais pas de recyclage,+,0,+,0,0
+Rumeur piv0t sur forum (Trivelle) contredite par hash 2023,0,--,0,0,0
+Rumeur ghostline sur forum (meme equipe) non prouvee,0,0,0,+,0
+Commune Hautecombe recoit un phishing cible le 15/12 (valmeris-assistance.example),0,--,0,0,--
