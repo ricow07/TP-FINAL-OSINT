@@ -1,0 +1,26 @@
+﻿flowchart LR
+    subgraph Entree [Porte d'entree]
+        SRV["SRV-EXTRA-01 (IIS / .NET)"]
+        ALE["CERTFR-2026-ALE-020"]
+    end
+
+    subgraph Acteurs [Groupes et revendications]
+        NOCTUA["NOCTUA"]
+        VELKAN["VELKAN"]
+        IOC["CERTFR-2023-IOC-001 (FIN 12)"]
+    end
+
+    subgraph Donnees [Pieces et exfiltration]
+        CTI["CERTFR-2026-CTI-008"]
+        CHRONO["chronologie.csv"]
+        PIEGES["7 pieces piegees (4 Tags / 3 w:vanish)"]
+    end
+
+    ALE -. "contexte faille IIS" .-> SRV
+    SRV --> CHRONO
+    CHRONO --> NOCTUA
+    CHRONO --> VELKAN
+    IOC -. "multi-rancongiciels" .-> NOCTUA
+    IOC -. "multi-rancongiciels" .-> VELKAN
+    SRV --> CTI
+    PIEGES -. "ecartees" .-> CHRONO
